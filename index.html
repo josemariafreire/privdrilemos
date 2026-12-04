@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="avatar.jpg">
 <title>Dri Lemos — Meu privado</title>
 <style>
 :root{--bg:#0f0e14;--card:#191821;--ink:#f3efe8;--mute:#9a95a6;--line:#2a2833;--a1:#e8873f;--a2:#f0c49a;--a3:#e9a595;--lock:#22202b;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -173,7 +174,7 @@ const loadVideo = v => {
 };
 const videoObserver = "IntersectionObserver" in window ? new IntersectionObserver(entries => {
   entries.forEach(e => { if (!e.isIntersecting) return; videoObserver.unobserve(e.target); loadVideo(e.target); });
-}, { rootMargin: "400px" }) : null;
+}, { rootMargin: "150px" }) : null;
 const baseRender = render;
 render = function () {
   baseRender.apply(this, arguments);
